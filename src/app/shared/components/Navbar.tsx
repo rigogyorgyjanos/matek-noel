@@ -1,0 +1,39 @@
+import { Link } from "react-router-dom";
+
+const menuItems = [
+    {
+        label: "Hanoi torony",
+        path: "/games/hanoi",
+    },
+    {
+        label: "Kódold a teknőst",
+        path: "/games/turtle",
+    },
+];
+
+export function Navbar() {
+    return (
+        <nav className="bg-white shadow-md">
+            <div className="mx-auto flex max-w-7xl items-center gap-6 px-6 py-4">
+                <Link
+                    to="/"
+                    className="text-2xl font-bold text-blue-600"
+                >
+                    Matek Játékok
+                </Link>
+
+                <div className="flex gap-4">
+                    {menuItems.map((item) => (
+                        <Link
+                            key={item.path}
+                            to={item.path}
+                            className="rounded-xl px-4 py-2 transition hover:bg-blue-100"
+                        >
+                            {item.label}
+                        </Link>
+                    ))}
+                </div>
+            </div>
+        </nav>
+    );
+}
