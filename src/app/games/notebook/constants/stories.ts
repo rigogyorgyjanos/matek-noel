@@ -4,7 +4,6 @@ export interface DictationStory {
     sentences: string[];
 }
 
-// Minden mondat ponttal végződik, hogy hallás után is egyértelmű legyen
 export const DICTATION_STORIES: DictationStory[] = [
     {
         slug: "hoember",

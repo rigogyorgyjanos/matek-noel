@@ -10,7 +10,7 @@ const items = [
     {
         path: "/notebook/tollbamondas",
         label: "Tollbamondás",
-        description: "Hallgasd meg a történetet, és írd le!",
+        description: "Olvasd el a történetet, és írd le a füzetedbe!",
         color: "bg-violet-600",
     },
     {
