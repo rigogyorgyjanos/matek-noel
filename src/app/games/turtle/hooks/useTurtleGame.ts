@@ -8,7 +8,6 @@ import { rotateRight } from "../logic/rotateRight";
 import { checkWin } from "../logic/checkWin";
 
 import { getNextPosition } from "../logic/getNextPosition";
-import { isPathTile } from "../utils/isPathTile";
 import { isWalkableTile } from "../utils/isWalkableTile";
 
 

@@ -9,12 +9,20 @@ const menuItems = [
         label: "Kódold a teknőst",
         path: "/games/turtle",
     },
+    {
+        label: "Számolás gyakorlása",
+        path: "/practice",
+    },
+    {
+        label: "Írás gyakorlása",
+        path: "/writing",
+    },
 ];
 
 export function Navbar() {
     return (
         <nav className="bg-white shadow-md">
-            <div className="mx-auto flex max-w-7xl items-center gap-6 px-6 py-4">
+            <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-6 px-6 py-4">
                 <Link
                     to="/"
                     className="text-2xl font-bold text-blue-600"
@@ -22,7 +30,7 @@ export function Navbar() {
                     Matek Játékok
                 </Link>
 
-                <div className="flex gap-4">
+                <div className="flex flex-wrap gap-4">
                     {menuItems.map((item) => (
                         <Link
                             key={item.path}
