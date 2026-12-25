@@ -2,12 +2,8 @@ import { Link } from "react-router-dom";
 
 const menuItems = [
     {
-        label: "Hanoi torony",
-        path: "/games/hanoi",
-    },
-    {
-        label: "Kódold a teknőst",
-        path: "/games/turtle",
+        label: "Játékok",
+        path: "/games",
     },
     {
         label: "Számolás gyakorlása",

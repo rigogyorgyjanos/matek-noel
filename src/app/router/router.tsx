@@ -1,6 +1,9 @@
 import { createBrowserRouter } from "react-router-dom";
 import { MainLayout } from "../layout/MainLayout";
 import { HomePage } from "../../pages/home/HomePage";
+import { GamesPage } from "../../pages/games/GamesPage";
+import { SudokuPage } from "../../pages/sudoku/SudokuPage";
+import { SudokuGamePage } from "../../pages/sudoku/SudokuGamePage";
 import { HanoiPage } from "../../pages/hanoi/HanoiPage";
 import { TurtlePage } from "../../pages/turtle/TurtlePage";
 import { ArithmeticPage } from "../../pages/arithmetic/AritmeticPage";
@@ -24,6 +27,18 @@ export const router = createBrowserRouter([
             {
                 index: true,
                 element: <HomePage />,
+            },
+            {
+                path: "games",
+                element: <GamesPage />,
+            },
+            {
+                path: "games/sudoku",
+                element: <SudokuPage />,
+            },
+            {
+                path: "games/sudoku/:level",
+                element: <SudokuGamePage />,
             },
             {
                 path: "games/hanoi",

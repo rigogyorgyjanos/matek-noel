@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 
-import { BackLink } from "../../app/games/notebook/components/BackLink";
+import { BackLink } from "../../app/shared/components/BackLink";
 import { DictationSheet } from "../../app/games/notebook/components/DictationSheet";
 import { MathSheet } from "../../app/games/notebook/components/MathSheet";
 import { findSheet } from "../../app/games/notebook/logic/sheetStorage";

@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router-dom";
 
-import { BackLink } from "../../app/games/notebook/components/BackLink";
+import { BackLink } from "../../app/shared/components/BackLink";
 import {
     DICTATION_STORIES,
     type DictationStory,

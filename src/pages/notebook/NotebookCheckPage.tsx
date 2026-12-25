@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-import { BackLink } from "../../app/games/notebook/components/BackLink";
+import { BackLink } from "../../app/shared/components/BackLink";
 import { loadSheets } from "../../app/games/notebook/logic/sheetStorage";
 
 const dateFormat = new Intl.DateTimeFormat("hu-HU", {

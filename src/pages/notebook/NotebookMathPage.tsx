@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
 import type { Operation } from "../../app/games/arithmetic/types/arithmetic.types";
-import { BackLink } from "../../app/games/notebook/components/BackLink";
+import { BackLink } from "../../app/shared/components/BackLink";
 import { createMathLines } from "../../app/games/notebook/logic/createMathLines";
 import { saveSheet } from "../../app/games/notebook/logic/sheetStorage";
 import {
