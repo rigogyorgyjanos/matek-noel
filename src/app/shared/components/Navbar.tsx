@@ -17,6 +17,10 @@ const menuItems = [
         label: "Írás gyakorlása",
         path: "/writing",
     },
+    {
+        label: "Füzetbe írás",
+        path: "/notebook",
+    },
 ];
 
 export function Navbar() {

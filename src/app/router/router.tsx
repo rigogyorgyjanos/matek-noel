@@ -9,6 +9,11 @@ import { PracticeRangePage } from "../../pages/practice/PracticeRangePage";
 import { PracticeGamePage } from "../../pages/practice/PracticeGamePage";
 import { WritingPage } from "../../pages/writing/WritingPage";
 import { WritingGamePage } from "../../pages/writing/WritingGamePage";
+import { NotebookPage } from "../../pages/notebook/NotebookPage";
+import { NotebookMathPage } from "../../pages/notebook/NotebookMathPage";
+import { NotebookDictationPage } from "../../pages/notebook/NotebookDictationPage";
+import { NotebookSheetPage } from "../../pages/notebook/NotebookSheetPage";
+import { NotebookCheckPage } from "../../pages/notebook/NotebookCheckPage";
 
 
 export const router = createBrowserRouter([
@@ -52,6 +57,26 @@ export const router = createBrowserRouter([
             {
                 path: "writing/:level",
                 element: <WritingGamePage />,
+            },
+            {
+                path: "notebook",
+                element: <NotebookPage />,
+            },
+            {
+                path: "notebook/szamolas",
+                element: <NotebookMathPage />,
+            },
+            {
+                path: "notebook/tollbamondas",
+                element: <NotebookDictationPage />,
+            },
+            {
+                path: "notebook/feladat/:id",
+                element: <NotebookSheetPage />,
+            },
+            {
+                path: "notebook/ellenorzes",
+                element: <NotebookCheckPage />,
             },
         ],
     },
